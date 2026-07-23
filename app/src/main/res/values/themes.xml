@@ -1,0 +1,8 @@
+<resources>
+    <!--
+        Minimal platform theme; actual UI theming is done in Compose
+        (see ui/theme/Theme.kt). This only prevents a flash of the default
+        Material theme before Compose takes over, and removes the action bar.
+    -->
+    <style name="Theme.MiBilletera" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MiBilletera</string>
+
+    <string name="nav_capture">Registrar</string>
+    <string name="nav_dashboard">Resumen</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="capture_placeholder">Mantén presionado para hablar\n\"veinte mil mercado\"</string>
+    <string name="dashboard_placeholder">Aquí verás tus indicadores financieros</string>
+    <string name="history_placeholder">Aquí verás tu historial de gastos</string>
+    <string name="settings_placeholder">Aquí irán los ajustes de la app</string>
+</resources>

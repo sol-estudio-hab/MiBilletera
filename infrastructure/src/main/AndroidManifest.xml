@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required by AndroidSpeechRecognizerAdapter for voice capture. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Required by SystemNotificationAdapter for budget alerts (API 33+). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+</manifest>
